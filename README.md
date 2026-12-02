@@ -18,6 +18,9 @@
 | 05 | [화면만 고쳤더니 밤에 배치가 되돌려 놨다](notes/05-dual-entry-points.md) | 아키텍처 · 레이어 경계 | |
 | 06 | [아침에 데이터가 비어 있는데 왜 그런지 알 수 없다](notes/06-batch-must-leave-traces.md) | 배치 운영 · 관측 가능성 | |
 | 07 | [암호화한 컬럼은 검색할 수 없다](notes/07-encrypted-columns-are-not-searchable.md) | 개인정보 · 설계 트레이드오프 | |
+| 08 | [연동할 채널이 하나 늘 때마다 왜 처음부터인가](notes/08-channel-integration.md) | 외부 연동 · 경계 설계 · 공통화 |  |
+| 09 | [긁어온 데이터에는 믿을 만한 키가 없다](notes/09-collected-data-has-no-stable-key.md) | 데이터 수집 · 멱등 적재 · 중복 배제 |  |
+| 10 | [문구를 코드 밖으로 뺐더니 배포가 둘로 늘었다](notes/10-messages-outside-the-code.md) | 다국어 · 설정 분리 · 배포 결합 |  |
 
 ## 글의 틀
 
