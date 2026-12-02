@@ -21,6 +21,12 @@
 | 08 | [연동할 채널이 하나 늘 때마다 왜 처음부터인가](notes/08-channel-integration.md) | 외부 연동 · 경계 설계 · 공통화 |  |
 | 09 | [긁어온 데이터에는 믿을 만한 키가 없다](notes/09-collected-data-has-no-stable-key.md) | 데이터 수집 · 멱등 적재 · 중복 배제 |  |
 | 10 | [문구를 코드 밖으로 뺐더니 배포가 둘로 늘었다](notes/10-messages-outside-the-code.md) | 다국어 · 설정 분리 · 배포 결합 |  |
+| 11 | [목록과 엑셀이 다른 숫자를 보여준다](notes/11-list-and-export-disagree.md) | 쿼리 중복 · 정합성 |  |
+| 12 | [저장과 전송을 한 버튼에 묶으면](notes/12-save-and-send-in-one-button.md) | 트랜잭션 경계 · 상태 설계 |  |
+| 13 | [한 칸만 바꿨는데 옆 칸이 같이 바뀐다](notes/13-partial-update-overwrites-everything.md) | 부분 수정 · null 의미 |  |
+| 14 | [비밀번호가 바뀌면 배포를 해야 하는 시스템](notes/14-secrets-should-not-need-a-deploy.md) | 설정·비밀 관리 · 보안 |  |
+| 15 | [리포트 쿼리는 왜 매주 고치게 되는가](notes/15-report-queries-keep-changing.md) | 집계 기준 · 스냅샷 |  |
+| 16 | [버튼을 숨기는 것은 권한이 아니다](notes/16-permission-is-not-a-ui-concern.md) | 권한 · 데이터 접근 범위 |  |
 
 ## 글의 틀
 
