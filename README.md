@@ -14,8 +14,10 @@
 | 01 | [멱등성 없는 재시도가 재고를 두 번 깎는다](notes/01-idempotent-retry.md) | 동시성 · 멱등성 · TOCTOU | [idempotent-fulfillment](examples/idempotent-fulfillment) |
 | 02 | [엑셀 한 번 내보내려다 서버가 죽는다](notes/02-streaming-excel-export.md) | 스트리밍 · 메모리 · fetch size | [streaming-excel](examples/streaming-excel) |
 | 03 | [같은 번호가 두 건에 찍히는 이유](notes/03-serial-number-contention.md) | 동시성 · 채번 · 유니크 제약 | |
-| 04 | _작성 예정_ — 타임아웃 계층과 커넥션 수명 | 외부 연동 · 커넥션 풀 | |
-| 05 | _작성 예정_ — 화면과 배치가 같은 일을 하는 시스템 | 아키텍처 · 분산 스케줄러 | |
+| 04 | [타임아웃을 늘렸는데 왜 여전히 1분에 끊기나](notes/04-timeout-layers.md) | 외부 연동 · 타임아웃 · 커넥션 풀 | |
+| 05 | [화면만 고쳤더니 밤에 배치가 되돌려 놨다](notes/05-dual-entry-points.md) | 아키텍처 · 레이어 경계 | |
+| 06 | [아침에 데이터가 비어 있는데 왜 그런지 알 수 없다](notes/06-batch-must-leave-traces.md) | 배치 운영 · 관측 가능성 | |
+| 07 | [암호화한 컬럼은 검색할 수 없다](notes/07-encrypted-columns-are-not-searchable.md) | 개인정보 · 설계 트레이드오프 | |
 
 ## 글의 틀
 
