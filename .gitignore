@@ -1,0 +1,7 @@
+# 금지어 목록 자체가 민감하다. 패턴만 저장소에 두고 실제 고유명사는 로컬에만 둔다.
+.forbidden.local
+
+target/
+.idea/
+*.iml
+.DS_Store
